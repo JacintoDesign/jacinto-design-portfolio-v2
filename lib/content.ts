@@ -59,27 +59,42 @@ export const about = {
       body: "I'm dedicated to creating high-quality, affordable courses that help students build real portfolio projects and confidently transition into web development careers — quality education accessible to everyone, regardless of background or budget.",
     },
   ],
-  latestCourse: {
-    label: "Latest course",
-    // Rendered as two lines, broken after the colon.
-    titleLines: [
-      "The Claude Code Bootcamp:",
-      "Design, Build, Test and Deploy with Claude",
-    ],
-    blurb:
-      "Master Claude Code and Claude Design to plan, build, test and deploy production-ready web apps — from backend architecture to motion-rich interfaces. Live on Zero to Mastery.",
-    url: "https://zerotomastery.io/courses/claude-code-bootcamp/",
-    linkLabel: "View the course",
-  },
-  nowPanel: {
-    label: "Course",
-    // Rendered as two lines, broken after the colon.
-    titleLines: ["The Vibe Coding Bootcamp:", "Become an AI-Augmented Developer"],
-    blurb:
-      "An AI-first path into tech — master tools like Cursor, Copilot, Claude and Gemini, direct your vision, build real projects, and create a job-ready portfolio. Live on Zero to Mastery.",
-    url: "https://academy.zerotomastery.io/a/aff_s02b4247/external?affcode=441520_7lacw2wa",
-    linkLabel: "View the course",
-  },
+  // Rendered in order as one row of cards. Titles break after the colon.
+  courses: [
+    {
+      id: "agentic",
+      label: "Latest course",
+      titleLines: [
+        "Agentic Engineering Bootcamp:",
+        "Real Skills for the Age of Agentic AI",
+      ],
+      blurb:
+        "Direct AI agents in Claude, Cursor, ChatGPT and Antigravity to plan, build, test and ship real software — from agent-ready specs to reviewing AI-written code.",
+      url: "https://academy.zerotomastery.io/a/aff_cd1sqkvg/external?affcode=441520_7lacw2wa",
+      linkLabel: "View the course",
+    },
+    {
+      id: "claude-code",
+      label: "Course",
+      titleLines: [
+        "The Claude Code Bootcamp:",
+        "Design, Build, Test and Deploy with Claude",
+      ],
+      blurb:
+        "Master Claude Code and Claude Design to plan, build, test and deploy production-ready web apps — from backend architecture to motion-rich interfaces.",
+      url: "https://academy.zerotomastery.io/a/aff_4h5z3gd7/external?affcode=441520_7lacw2wa",
+      linkLabel: "View the course",
+    },
+    {
+      id: "vibe-coding",
+      label: "Course",
+      titleLines: ["The Vibe Coding Bootcamp:", "Become an AI-Augmented Developer"],
+      blurb:
+        "An AI-first path into tech — master tools like Cursor, Copilot, Claude and Gemini, direct your vision, build real projects, and create a job-ready portfolio.",
+      url: "https://academy.zerotomastery.io/a/aff_s02b4247/external?affcode=441520_7lacw2wa",
+      linkLabel: "View the course",
+    },
+  ],
 };
 
 export const projectsSection = {

@@ -38,23 +38,43 @@ I'm dedicated to creating high-quality, affordable courses that help students bu
 
 ---
 
-## Latest Course Panel
+## Courses
+
+Three cards, one row, in this order.
+
+### Agentic Engineering Bootcamp
 
 **Label:** Latest course
 
-**Title:** The Claude Code Bootcamp: Design, Build, Test and Deploy with Claude
+**Title:** Agentic Engineering Bootcamp: Real Skills for the Age of Agentic AI
 
-**Blurb:** Master Claude Code and Claude Design to plan, build, test and
-deploy production-ready web apps — from backend architecture to motion-rich
-interfaces. Live on Zero to Mastery.
+**Blurb:** Direct AI agents in Claude, Cursor, ChatGPT and Antigravity to
+plan, build, test and ship real software — from agent-ready specs to
+reviewing AI-written code.
 
-**URL:** https://zerotomastery.io/courses/claude-code-bootcamp/
+**URL:** https://academy.zerotomastery.io/a/aff_cd1sqkvg/external?affcode=441520_7lacw2wa
 
 **Link label:** View the course
 
 ---
 
-## Now Panel
+### Claude Code Bootcamp
+
+**Label:** Course
+
+**Title:** The Claude Code Bootcamp: Design, Build, Test and Deploy with Claude
+
+**Blurb:** Master Claude Code and Claude Design to plan, build, test and
+deploy production-ready web apps — from backend architecture to motion-rich
+interfaces.
+
+**URL:** https://academy.zerotomastery.io/a/aff_4h5z3gd7/external?affcode=441520_7lacw2wa
+
+**Link label:** View the course
+
+---
+
+### Vibe Coding Bootcamp
 
 **Label:** Course
 
@@ -62,7 +82,7 @@ interfaces. Live on Zero to Mastery.
 
 **Blurb:** An AI-first path into tech — master tools like Cursor, Copilot,
 Claude and Gemini, direct your vision, build real projects, and create a
-job-ready portfolio. Live on Zero to Mastery.
+job-ready portfolio.
 
 **URL:** https://academy.zerotomastery.io/a/aff_s02b4247/external?affcode=441520_7lacw2wa
 
